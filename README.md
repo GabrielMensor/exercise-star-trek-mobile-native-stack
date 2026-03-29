@@ -1,1 +1,1 @@
-Stack exigida: Native Stack com passagem de dados por props
+Exigência: Native Stack com passagem de dados por props
